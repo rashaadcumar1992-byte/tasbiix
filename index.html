@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasbiix Counter - Nice UI</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* DUCO */
+    .duco {
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    .duco-so {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .duco-ar {
+      font-size: 15px;
+      direction: rtl;
+      opacity: 0.9;
+    }
+
+    
+    #icon {
+      font-size: 45px;
+      height: 55px;
+      margin-bottom: 10px;
+      transition: 0.3s;
+    }
+
+    /* COUNTER */
+    #counter {
+      font-size: 60px;
+      font-weight: bold;
+      background: #ffffff22;
+      padding: 20px 40px;
+      border-radius: 15px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(5px);
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    /* BUTTONS */
+    .buttons {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 18px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.25s;
+    }
+
+    #btnIncr {
+      background: #4caf50;
+      color: white;
+    }
+
+    #btnDecr {
+      background: #f44336;
+      color: white;
+    }
+
+    #btnReset {
+      background: #ffca28;
+      color: #333;
+    }
+
+    button:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- DUCO -->
+  <div class="duco">
+    <p class="duco-so">
+      “Xuska Ilaahay wuxuu qalbiga gelinayaa deganaan iyo kheyr badan.”
+    </p>
+    <p class="duco-ar">
+      سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ
+    </p>
+  </div>
+
+  
+  <div id="icon"></div>
+
+  
+  <div id="counter">0</div>
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button id="btnIncr">Increase</button>
+    <button id="btnDecr">Decrease</button>
+    <button id="btnReset">Reset</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
